@@ -23,9 +23,3 @@ Players explore a series of rooms, battle monsters, manage health, and survive r
    ```bash
    javac DungeonCrawler.java
    java DungeonCrawler
-
-## Future Improvements
-	•	Separate classes for Player and Monster
-	•	Inventory system
-	•	Difficulty levels
-	•	Save/load functionality
